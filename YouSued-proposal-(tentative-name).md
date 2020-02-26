@@ -41,4 +41,20 @@ Welcome to the full_stack_project wiki!
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
+**Views**
+| col name  | data type  | details  |   |   |
+|---|---|---|---|---|
+|  id | integer  | not null, primary key  |   |   |
+|  count | integer  |  |   |   |
+|  created_at | datetime  | not null  |   |   |
+| updated_at  | datetime  |  not null |   |   |
+
+**Subscribes**
+| col name  | data type  | details  |   |   |
+|---|---|---|---|---|
+|  id | integer  | not null, primary key  |   |   |
+|  count | integer  |  |   |   |
+|  created_at | datetime  | not null  |   |   |
+| updated_at  | datetime  |  not null |   |   |
+
 
