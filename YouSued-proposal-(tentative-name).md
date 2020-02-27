@@ -45,15 +45,15 @@ Welcome to the full_stack_project wiki!
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
-|  count | integer  |  |   |   |
+|  view_count | integer  |  |   |   |
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
-**Subscribes**
+**Subscribers**
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
-|  count | integer  |  |   |   |
+|  subscriber_count | integer  |  |   |   |
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
