@@ -33,7 +33,7 @@ Welcome to the full_stack_project wiki!
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
-**Uploads**
+**uploads**
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
@@ -41,7 +41,7 @@ Welcome to the full_stack_project wiki!
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
-**Views**
+**views**
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
@@ -49,7 +49,7 @@ Welcome to the full_stack_project wiki!
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
-**Subscribers**
+**subscribers**
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
