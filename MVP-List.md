@@ -4,6 +4,7 @@ AdTube is a YouTube clone where users can upload videos (only ads) which can be 
 
 ## 1. Hosting on Heroku
 ## 2. New Account creation, login, demo login
+* Users can create account, signin, signout
 ## 3. Videos
 ## 4. Likes/Dislikes 
 ## 5. Comments
