@@ -1,6 +1,6 @@
 
 # **users**
-| col name  | data type  | details  |   |   |
+| col name  | data type  | details  |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
 |  username | string  |  not null, indexed, unique |   |   |
