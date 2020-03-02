@@ -19,6 +19,10 @@ AdTube is a YouTube clone where users can upload videos (specifically ads) which
 * any user can search for a particular video
 ## 7. Production README
 ## Bonus
-### 8. Number of views for upload (video)
+### 8. Number of views for video
+* display number of views for a particular video
 ### 9. Up/Down Votes for Comments
+* count is displayed for number of up or down votes for a particular comment
 ### 10. Channels and Subscriptions
+* signed in users can create a channel
+* signed in users can subscribe to a channel of another user
