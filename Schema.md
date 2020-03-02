@@ -1,6 +1,5 @@
-Welcome to the full_stack_project wiki!
 
-**users**
+****users****
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
