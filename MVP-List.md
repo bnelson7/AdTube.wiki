@@ -1,1 +1,3 @@
-a
+**MVP List**
+
+AdTube is a YouTube clone where users can upload videos (specifically ads) which can be viewed and played back by other users. Users can search for videos, like videos and comments as well as comment on videos and create channels and subscribe to other users channels.
