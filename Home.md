@@ -6,6 +6,6 @@ AdTube Live!
 
 * [MVP List](https://github.com/bnelson7/AdTube/wiki/MVP-List)
 * [Schema](https://github.com/bnelson7/AdTube/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/bnelson7/AdTube/wiki/Sample-State)
 * Frontend Routes and Components
 * Backend Routes
