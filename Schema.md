@@ -10,7 +10,7 @@
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
-**comments**
+# **comments**
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
@@ -21,7 +21,7 @@
 | upvotes  | integer |   |   |   |
 | downvotes  | integer |   |   |   |
 
-**likes/dislikes**
+# **likes/dislikes**
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
@@ -32,7 +32,7 @@
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
-**uploads**
+# **uploads**
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
@@ -40,7 +40,7 @@
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
-**views**
+# **views**
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
@@ -48,7 +48,7 @@
 |  created_at | datetime  | not null  |   |   |
 | updated_at  | datetime  |  not null |   |   |
 
-**subscribers**
+# **subscribers**
 | col name  | data type  | details  |   |   |
 |---|---|---|---|---|
 |  id | integer  | not null, primary key  |   |   |
