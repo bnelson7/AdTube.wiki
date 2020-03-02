@@ -1,14 +1,22 @@
 # **MVP List**
 
-AdTube is a YouTube clone where users can upload videos (only ads) which can be viewed and played back by other users. Users can search for videos, like videos and comments as well as comment on videos and create channels and subscribe to other users channels.
+AdTube is a YouTube clone where users can upload videos (specifically ads) which can be viewed and played back by other users. Users can search for videos, like videos and comments as well as comment on videos and create channels and subscribe to other users channels.
 
 ## 1. Hosting on Heroku
 ## 2. New Account creation, login, demo login
-* Users can create account, signin, signout
+* Users can create account, sign in, sign out
+* Users can use demo sign in to test site
+* Users can only use certain features if signed in like upload videos, like videos, make comments
 ## 3. Videos
+* signed in users can upload videos
+* anyone who vists the site can view videos
 ## 4. Likes/Dislikes 
+* signed in users can like or dislike a video or comment
+* count is displayed for each like and dislike on a video or comment
 ## 5. Comments
+* signed in users can comment on videos and respond to other users comments
 ## 6. Search
+* any user can search for a particular video
 ## 7. Production README
 ## Bonus
 ### 8. Number of views for upload (video)
