@@ -18,15 +18,10 @@
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "red_dragon",
-        UserUploadIds: [1, 3],        
-      },
       25: {
         id: 25,
         username: "fartdotcom",
-        authoredChirpIds: [2],
+        authoredUploadIds: [2],
         imgUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRBMpE3gEEaW7uL9IPfhqeKHGnNQMiCAWyRJI6qmr_Rb-BBnpOx"
       }
     },
