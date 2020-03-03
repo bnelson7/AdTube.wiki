@@ -11,3 +11,7 @@
 ### **uploads**
 * GET /api/uploads
 * GET /api/uploads/:id
+* POST /api/uploads
+* DELETE /api/uploads/:id
+### **comments**
+* 
