@@ -15,7 +15,7 @@
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  body | string  | not null  |
-| user_id  | string  | not null, indexed, foreign_key  |
+| user_id  | integer  | not null, indexed, foreign_key  |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
 | upvotes  | integer |   |
@@ -25,20 +25,16 @@
 | col name  | data type  | details  |
 |---|---|---|
 | id | integer  | not null, primary key  |
-| upload_id | string  | not null, indexed, foreign_key  |
-| comment_id  | string  | not null, indexed, foreign_key  |
-|  user_id  | string  | not null, indexed, foreign_key  |
+|  user_id  | integer  | not null, indexed, foreign_key  |
 | status  | string  |   |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
 
-# **uploads**
+# **videos**
 | col name  | data type  | details  |
 |---|---|---|
 |  id | integer  | not null, primary key  |
-|  comment_id | string  | not null, indexed, foreign_key  |
-|  like_id | string  | not null, indexed, foreign_key  |
-|  user_id | string  | not null, indexed, foreign_key  |
+|  user_id | integer  | not null, indexed, foreign_key  |
 |  title | string  | not null  |
 |  description | string  | not null  |
 |  created_at | datetime  | not null  |
@@ -48,11 +44,12 @@
 | col name  | data type  | details  |
 |---|---|---|
 |  id | integer  | not null, primary key  |
+|  video_id | integer  | not null, indexed, foreign_key  |
 |  view_count | integer  |  |
 |  created_at | datetime  |  not null |
 |  updated_at | datetime  |  not null |
 
-# **subscribers**
+# **channel**
 | col name  | data type  | details  |
 |---|---|---|
 |  id | integer  | not null, primary key  |
