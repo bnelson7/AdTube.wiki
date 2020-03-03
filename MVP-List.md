@@ -9,7 +9,7 @@ AdTube is a YouTube clone where users can upload videos (specifically ads) which
 * Users can only use certain features if signed in like upload videos, like videos, make comments
 ## 3. Videos
 * signed in users can upload videos
-* anyone who vists the site can view videos
+* anyone who vists the site can stream videos
 ## 4. Likes/Dislikes 
 * signed in users can like or dislike a video or comment
 * count is displayed for each like and dislike on a video or comment
