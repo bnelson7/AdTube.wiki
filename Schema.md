@@ -7,6 +7,7 @@
 |  email | string  | not null, indexed, unique  |
 | password_digest  |  string | not null  |
 | session_token  | string  | not null, indexed, unique  |
+|  upload_id | string  | not null, indexed, foreign_key  |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
 
@@ -26,7 +27,7 @@
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  comment_id | string  | not null, indexed, foreign_key  |
-|  video_id | string  | not null, indexed, foreign_key  |
+|  upload_id | string  | not null, indexed, foreign_key  |
 | user_id  | string  | not null, indexed, foreign_key  |
 | status  | string  |   |
 |  created_at | datetime  | not null  |
