@@ -3,20 +3,20 @@
 *  ```GET / StaticPagesController#root```
 ## API Endpoints
 ### **users**
-* ```GET /api/users```
+* ```GET /api/users/:id```
 * ```POST /api/users```
 ### **session**
 * ```POST /api/session``` - log in
 * ```DELETE /api/session``` - log out
-### **uploads**
-* ```GET /api/uploads```
-* ```GET /api/uploads/:id```
-* ```POST /api/uploads```
-* ```DELETE /api/uploads/:id```
+### **videos**
+* ```GET /api/videos```
+* ```GET /api/videos/:id```
+* ```POST /api/videos```
+* ```DELETE /api/videos/:id```
 ### **likes**
-* ```POST /api/uploads/:upload_id/likes```
-* ```DELETE /api/uploads/:upload_id/likes```
+* ```POST /api/videos/:video_id/likes```
+* ```DELETE /api/videos/:video_id/likes```
 ### **comments**
-* ```POST /api/uploads/:upload_id/comments```
-* ```DELETE /api/uploads/:upload_id/comments```
-* ```PATCH /api/uploads/:upload_id/comments```
+* ```POST /api/videos/:video_id/comments```
+* ```DELETE /api/videos/:video_id/comments```
+* ```PATCH /api/videos/:video_id/comments```
