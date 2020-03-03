@@ -21,7 +21,7 @@
 | upvotes  | integer |   |
 | downvotes  | integer |   |
 
-# **likes/dislikes**
+# **likes**
 | col name  | data type  | details  |
 |---|---|---|
 |  id | integer  | not null, primary key  |
