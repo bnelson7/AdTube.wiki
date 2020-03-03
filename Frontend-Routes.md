@@ -1,13 +1,13 @@
 # **Frontend Routes**
 
-* Root
-   * App
-       * NavBar
+* ```Root```
+   * ```App```
+       * ```NavBar```
        * Main Component (uploadsIndexContainer)
-       * SideBar
+       * ```SideBar```
 
 
-* /
+* ```/```
   * uploadIndex
     * uploadIndexItem
 * /login
