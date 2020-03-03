@@ -37,23 +37,24 @@
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  comment_id | string  | not null, indexed, foreign_key  |
+|  like_id | string  | not null, indexed, foreign_key  |
 |  created_at | datetime  | not null  |
-| updated_at  | datetime  |  not null |
+|  updated_at | datetime  |  not null |
 
 # **views**
 | col name  | data type  | details  |
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  view_count | integer  |  |
-|  created_at | datetime  | not null  |
-| updated_at  | datetime  |  not null |
+|  created_at | datetime  |  not null |
+|  updated_at | datetime  |  not null |
 
 # **subscribers**
 | col name  | data type  | details  |
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  subscriber_count | integer  |  |
-|  created_at | datetime  | not null  |
-| updated_at  | datetime  |  not null |
+|  created_at | datetime  |  not null |
+|  updated_at | datetime  |  not null |
 
 
