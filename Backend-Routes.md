@@ -18,5 +18,5 @@
 * ```DELETE /api/videos/:video_id/likes```
 ### **comments**
 * ```POST /api/videos/:video_id/comments```
-* ```DELETE /api/videos/:video_id/comments```
-* ```PATCH /api/videos/:video_id/comments```
+* ```DELETE /api/videos/:video_id/comments/:comment_id```
+* ```PATCH /api/videos/:video_id/comments/:comment_id```
