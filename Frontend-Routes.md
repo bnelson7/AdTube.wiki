@@ -8,12 +8,12 @@
 
 
 * ```/```
-  * ```uploadIndex```
-    * ```uploadIndexItem```
+  * ```videoIndex```
+    * ```videoIndexItem```
 * ```/login```
   * ```SessionForm```
 * ```/signup```
   * ```SessionForm```
-* ```/uploads/new```
-* ```/uploads/uploadId```
-  * ```UploadShow```
+* ```/videos/new```
+* ```/videos/videoId```
+  * ```VideoShow```
