@@ -38,6 +38,7 @@
 |  id | integer  | not null, primary key  |
 |  comment_id | string  | not null, indexed, foreign_key  |
 |  like_id | string  | not null, indexed, foreign_key  |
+|  user_id | string  | not null, indexed, foreign_key  |
 |  title | string  | not null  |
 |  description | string  | not null  |
 |  created_at | datetime  | not null  |
