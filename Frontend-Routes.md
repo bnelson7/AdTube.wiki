@@ -15,6 +15,6 @@
 * ```/signup```
   * ```SessionForm```
 * ```/videos/new```
-  * ```videoForm```
+  * ```VideoForm```
 * ```/videos/:videoId```
   * ```VideoShow```
