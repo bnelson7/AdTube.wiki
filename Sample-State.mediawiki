@@ -13,35 +13,35 @@
       },
       3: {
         id: 3,
-        description: "bluebirds are more like fruit",
+        description: "cat plays piano",
         authorId: 11,
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+        username: "red_dragon",
+        UserUploadIds: [1, 3],        
       },
       25: {
         id: 25,
-        username: "blue_toucan",
+        username: "fartdotcom",
         authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        imgUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRBMpE3gEEaW7uL9IPfhqeKHGnNQMiCAWyRJI6qmr_Rb-BBnpOx"
       }
     },
-    chirpLikes: {
+    VideoLikes: {
       10: {
         likerId: 11,
-        chirpId: 1,
+        uploadId: 1,
       },
       11: {
         likerId: 25,
-        chirpId: 1,
+        uploadId: 1,
       },
       12: {
         likerId: 25,
-        chirpId: 3,
+        uploadId: 3,
       },
     }
   },
@@ -50,7 +50,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    upload: ["Upload title cannot be blank"],
+    comment: ["comment is not inappropriate enough"]
   },
   session: { currentUserId: 25 }
 }
