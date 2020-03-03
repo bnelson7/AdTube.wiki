@@ -32,7 +32,7 @@
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
 
-# **videos**
+# **uploads**
 | col name  | data type  | details  |
 |---|---|---|
 |  id | integer  | not null, primary key  |
