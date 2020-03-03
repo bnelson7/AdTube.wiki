@@ -8,8 +8,8 @@
 
 
 * /
-  * uploadIndex
-    * uploadIndexItem
+ * uploadIndex
+   * uploadIndexItem
 * /login
   * SessionForm
 * /signup
