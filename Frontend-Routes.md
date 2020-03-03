@@ -1,5 +1,6 @@
 # **Frontend Routes**
 
 * Root
-    * App
+   * App
+       * NavBar
 
