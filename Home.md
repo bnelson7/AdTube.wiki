@@ -2,7 +2,7 @@ Welcome to the AdTube wiki!
 
 # **AdTube Design Documents**
 
-[AdTube](https://adtube1.herokuapp.com/#/)
+[AdTube Live!](https://adtube1.herokuapp.com/#/)
 
 * [MVP List](https://github.com/bnelson7/AdTube/wiki/MVP-List)
 * [Schema](https://github.com/bnelson7/AdTube/wiki/Schema)
