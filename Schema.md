@@ -37,6 +37,7 @@
 |  user_id | integer  | not null, indexed, foreign_key  |
 |  title | string  | not null  |
 |  description | string  | not null  |
+|  views | integer  | not null  |
 |  created_at | datetime  | not null  |
 |  updated_at | datetime  |  not null |
 
