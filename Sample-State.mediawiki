@@ -1,6 +1,6 @@
 {
   entities: {
-    uploads: {
+    videos: {
       1: {
         id: 1,
         description: "guy gets hit in nuts",
