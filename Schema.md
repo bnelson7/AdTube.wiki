@@ -38,6 +38,7 @@
 |  title | string  | not null  |
 |  description | string  |  |
 |  views | integer  | not null  |
+|  upload_date | string  | not null  |
 |  created_at | datetime  | not null  |
 |  updated_at | datetime  |  not null |
 
