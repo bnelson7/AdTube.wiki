@@ -19,7 +19,7 @@
 | video_id  | integer  | not null, indexed, foreign_key  |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
-| status  | boolean |   |
+| likes  | integer | not null  |
 
 # **likes**
 | col name  | data type  | details  |
@@ -27,7 +27,7 @@
 | id | integer  | not null, primary key  |
 |  liker_id  | integer  | not null, indexed, foreign_key  |
 | likeable  | references  | not null, indexed, foreign_key, polymorphic  |
-| status  | boolean  | not null  |
+| status  | integer  | not null  |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
 
@@ -39,6 +39,7 @@
 |  title | string  | not null  |
 |  description | string  |  |
 |  views | integer  | not null  |
+|  likes | integer  | not null  |
 |  upload_id | integer  | not null  |
 |  created_at | datetime  | not null  |
 |  updated_at | datetime  |  not null |
@@ -47,7 +48,7 @@
 | col name  | data type  | details  |
 |---|---|---|
 |  id | integer  | not null, primary key  |
-|  subscriber_count | integer  |  |
+|  subscribers | integer  | not null |
 |  created_at | datetime  |  not null |
 |  updated_at | datetime  |  not null |
 
