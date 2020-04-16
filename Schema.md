@@ -46,7 +46,7 @@
 | col name  | data type  | details  |
 |---|---|---|
 |  id | integer  | not null, primary key  |
-|  owner_id | integer  | not null, foregign key  |
+|  owner_id | integer  | not null, foreign key  |
 |  uploads | integer  | not null |
 |  subscribers | integer  | not null |
 |  created_at | datetime  |  not null |
