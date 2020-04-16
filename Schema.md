@@ -38,7 +38,7 @@
 |  title | string  | not null  |
 |  description | string  |  |
 |  views | integer  | not null  |
-|  uploaded_by | string  | not null  |
+|  upload_id | integer  | not null  |
 |  created_at | datetime  | not null  |
 |  updated_at | datetime  |  not null |
 
