@@ -54,13 +54,15 @@
       },
     }
   },
-  ui: {
-    loading: true/false
+ session: { 
+    currentUser: 25 
   },
-  errors: {
+ errors: {
     login: ["Incorrect username/password combination"],
     upload: ["Upload title cannot be blank"],
     comment: ["comment is not inappropriate enough"]
   },
-  session: { currentUserId: 25 }
+  ui: {
+    loading: true/false
+  }
 }
