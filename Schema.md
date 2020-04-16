@@ -42,15 +42,6 @@
 |  created_at | datetime  | not null  |
 |  updated_at | datetime  |  not null |
 
-# **views**
-| col name  | data type  | details  |
-|---|---|---|
-|  id | integer  | not null, primary key  |
-|  video_id | integer  | not null, indexed, foreign_key  |
-|  view_count | integer  |  |
-|  created_at | datetime  |  not null |
-|  updated_at | datetime  |  not null |
-
 # **channel**
 | col name  | data type  | details  |
 |---|---|---|
