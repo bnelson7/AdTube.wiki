@@ -1,23 +1,6 @@
 {
  entities: {
-    videos: {
-      1: {
-        id: 1,
-        description: "guy gets hit in nuts",
-        userId: 11
-      },
-      2: {
-        id: 2,
-        description: "lofi chill music",
-        userId: 25,
-      },
-      3: {
-        id: 3,
-        description: "cat plays piano",
-        authorId: 11,
-      }
-    },
-    users: {
+     users: {
       25: {
         id: 25,
         username: "fartdotcom",
@@ -27,6 +10,44 @@
         likes: {
           comment: [],
           videos: []
+        }
+      }
+    },
+    videos: {
+      1: {
+        id: 1,
+        title: ""
+        description: "guy gets hit in nuts",
+        creatorId: 11,
+        createdAt: 3 months ago,
+        views: 299,
+        likes: {
+           like: 24,
+           dislike: 13
+        }
+      },
+      2: {
+        id: 2,
+        title: "",
+        description: "lofi chill music",
+        creatorId: 25,
+        createdAt: 3 months ago,
+        views: 299,
+        likes: {
+           like: 24,
+           dislike: 13
+        }
+      },
+      3: {
+        id: 3,
+        title: "",
+        description: "cat plays piano",
+        creatorId: 15,
+        createdAt: 7 months ago,
+        views: 789,
+        likes: {
+           like: 34,
+           dislike: 17
         }
       }
     },
