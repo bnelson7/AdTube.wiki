@@ -51,27 +51,14 @@
         }
       }
     },
-  likes: {
-      10: {
-        likerId: 11,
-        videoId: 1,
-        status: like
-      },
-      11: {
-        likerId: 25,
-        videoId: 1,
-        status: dislike
-      },
-      12: {
-        likerId: 25,
-        videoId: 3,
-        status: like
-      },
-    }
   comments: {
       9: {
         userId: 21,
         body: "this video sucks",
+        likes: {
+           like: 14,
+           dislike: 27
+        }
       },
       16: {
         userId: 7,
