@@ -26,6 +26,7 @@
 |---|---|---|
 | id | integer  | not null, primary key  |
 |  liker_id  | integer  | not null, indexed, foreign_key  |
+| likeable  | references  | not null, indexed, foreign_key, polymorphic  |
 | status  | boolean  | not null  |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
