@@ -54,15 +54,18 @@
   likes: {
       10: {
         likerId: 11,
-        uploadId: 1,
+        videoId: 1,
+        status: like
       },
       11: {
         likerId: 25,
-        uploadId: 1,
+        videoId: 1,
+        status: dislike
       },
       12: {
         likerId: 25,
-        uploadId: 3,
+        videoId: 3,
+        status: like
       },
     }
   comments: {
