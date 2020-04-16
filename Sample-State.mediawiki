@@ -1,6 +1,6 @@
 {
- entities: {
-     users: {
+entities: {
+  users: {
       25: {
         id: 25,
         username: "fartdotcom",
@@ -13,7 +13,7 @@
         }
       }
     },
-    videos: {
+ videos: {
       1: {
         id: 1,
         title: ""
@@ -51,7 +51,7 @@
         }
       }
     },
-    likes: {
+ likes: {
       10: {
         likerId: 11,
         uploadId: 1,
@@ -65,7 +65,7 @@
         uploadId: 3,
       },
     }
-    comments: {
+ comments: {
       9: {
         userId: 21,
         body: "this video sucks",
@@ -80,15 +80,15 @@
       },
     }
   },
- session: { 
+session: { 
     currentUser: 25 
   },
- errors: {
+errors: {
     login: ["Incorrect username/password combination"],
     upload: ["Upload title cannot be blank"],
     comment: ["comment is not inappropriate enough"]
   },
-  ui: {
+ui: {
     loading: true/false
   }
 }
