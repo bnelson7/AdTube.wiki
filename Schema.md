@@ -15,11 +15,11 @@
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  body | string  | not null  |
-| user_id  | integer  | not null, indexed, foreign_key  |
+| author_id  | integer  | not null, indexed, foreign_key  |
+| video_id  | integer  | not null, indexed, foreign_key  |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
-| upvotes  | integer |   |
-| downvotes  | integer |   |
+| status  | boolean |   |
 
 # **likes**
 | col name  | data type  | details  |
