@@ -1,4 +1,3 @@
-
 # **users**
 | col name  | data type  | details  |
 |---|---|---|
@@ -9,6 +8,18 @@
 | session_token  | string  | not null, indexed, unique  |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
+
+# **videos**
+| col name  | data type  | details  |
+|---|---|---|
+|  id | integer  | not null, primary key  |
+|  creator_id | integer  | not null, indexed, foreign_key  |
+|  title | string  | not null  |
+|  description | string  |  |
+|  views | integer  | not null  |
+|  likes | integer  | not null  |
+|  created_at | datetime  | not null  |
+|  updated_at | datetime  |  not null |
 
 # **comments**
 | col name  | data type  | details  |
@@ -30,19 +41,6 @@
 | status  | integer  | not null  |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
-
-# **videos**
-| col name  | data type  | details  |
-|---|---|---|
-|  id | integer  | not null, primary key  |
-|  user_id | integer  | not null, indexed, foreign_key  |
-|  title | string  | not null  |
-|  description | string  |  |
-|  views | integer  | not null  |
-|  likes | integer  | not null  |
-|  upload_id | integer  | not null  |
-|  created_at | datetime  | not null  |
-|  updated_at | datetime  |  not null |
 
 # **channel**
 | col name  | data type  | details  |
