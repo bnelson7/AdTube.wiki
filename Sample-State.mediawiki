@@ -80,15 +80,15 @@
       },
     }
   },
-session: { 
+ session: { 
     currentUser: 25 
   },
-errors: {
+ errors: {
     login: ["Incorrect username/password combination"],
     upload: ["Upload title cannot be blank"],
     comment: ["comment is not inappropriate enough"]
   },
-ui: {
+ ui: {
     loading: true/false
   }
 }
