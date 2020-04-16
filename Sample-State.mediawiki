@@ -5,6 +5,8 @@
         id: 1,
         description: "guy gets hit in nuts",
         userId: 11,
+        uploads: [],
+        comments: []
       },
       2: {
         id: 2,
