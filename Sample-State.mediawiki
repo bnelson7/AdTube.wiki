@@ -1,5 +1,5 @@
 {
-entities: {
+ entities: {
   users: {
       25: {
         id: 25,
