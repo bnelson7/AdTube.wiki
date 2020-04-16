@@ -4,9 +4,7 @@
       1: {
         id: 1,
         description: "guy gets hit in nuts",
-        userId: 11,
-        uploads: [],
-        comments: []
+        userId: 11
       },
       2: {
         id: 2,
@@ -23,8 +21,13 @@
       25: {
         id: 25,
         username: "fartdotcom",
-        authoredUploadIds: [2],
-        imgUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRBMpE3gEEaW7uL9IPfhqeKHGnNQMiCAWyRJI6qmr_Rb-BBnpOx"
+        email: "fartdotcom@gmail.com",
+        uploads: [],
+        comments: [],
+        likes: {
+          comment: [],
+          videos: []
+        }
       }
     },
     likes: {
