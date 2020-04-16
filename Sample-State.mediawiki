@@ -87,9 +87,13 @@
     currentUser: 25 
   },
  errors: {
-    login: ["Incorrect username/password combination"],
-    upload: ["Upload title cannot be blank"],
-    comment: ["comment is not inappropriate enough"]
+    session: ["Incorrect username/password combination"],
+    videos: {
+       ["Title can't be blank"],
+    }
+    comments: {
+       ["comment must have a body"],
+    }
   },
  ui: {
     loading: true/false
