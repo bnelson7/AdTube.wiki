@@ -17,7 +17,6 @@
 |  title | string  | not null  |
 |  description | string  |  |
 |  views | integer  | not null  |
-|  likes | integer  | not null  |
 |  created_at | datetime  | not null  |
 |  updated_at | datetime  |  not null |
 
