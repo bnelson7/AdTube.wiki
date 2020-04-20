@@ -14,7 +14,7 @@
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  creator_id | integer  | not null, indexed, foreign_key  |
-|  title | string  | not null  |
+|  title | string  | not null, indexed  |
 |  description | string  |  |
 |  views | integer  | not null  |
 |  created_at | datetime  | not null  |
