@@ -30,6 +30,7 @@
 |  created_at | datetime  | not null  |
 | updated_at  | datetime  |  not null |
 | likes  | integer | not null  |
+| replies  | integer | not null  |
 
 # **likes**
 | col name  | data type  | details  |
