@@ -14,6 +14,7 @@
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  creator_id | integer  | not null, indexed, foreign_key  |
+|  channel_id | integer  | indexed, foreign key  |
 |  title | string  | not null, indexed  |
 |  description | string  |  |
 |  views | integer  | not null  |
@@ -47,7 +48,6 @@
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  owner_id | integer  | not null, foreign key  |
-|  uploads | integer  | not null |
 |  subscribers | integer  | not null |
 |  created_at | datetime  |  not null |
 |  updated_at | datetime  |  not null |
